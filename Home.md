@@ -27,3 +27,12 @@ In the "Style" tab you can find this:
 * Font size
 * Custom Font Identifier. To use custom fonts, you need to additionally install resourcepacks which contain TTF and OTF fonts. Check out custom [resourcepack](https://github.com/JustS-js/World-Days/blob/1.20/static/font.zip) by me to see for yourself
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_9.png)
+
+## Settings With Cloth Config API and Without Mod Menu installed
+1. Go to "Options...", than "Video Settings...". You will see "World Days Config" button on top of the screen. Press it, and from there follow instruction above.
+![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_10.png)
+
+## Settings Without other mods installed
+1. Go to "Options...", than "Video Settings...". On the bottom of the screen you will see "Enable Text Rendering of Day Counter" button. By pressing on it, you can enable/disable the rendering of text from the mod.
+2. To customize more advanced settings, you will need to got to "/.minecraft/config/WorldDays.json" file and redact it by yourself. Then restart the game to apply changes.
+![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_11.png)
