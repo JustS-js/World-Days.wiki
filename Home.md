@@ -46,4 +46,5 @@ In the example, to load chosen font we need to input the "minecraft:" namespace,
 "minecraft:test"
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_12.png)
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_3.png)
+![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_4.png)
 
