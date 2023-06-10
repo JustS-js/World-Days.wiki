@@ -37,3 +37,13 @@ In the "Style" tab you can find this:
 1. Go to "Options...", than "Video Settings...". On the bottom of the screen you will see "Enable Text Rendering of Day Counter" button. By pressing on it, you can enable/disable the rendering of text from the mod.
 2. To customize more advanced settings, you will need to got to "/.minecraft/config/WorldDays.json" file and redact it by yourself. Then restart the game to apply changes.
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_11.png)
+
+# Custom Fonts
+To use your Custom Fonts in game, you will need to additionally install resourcepacks which contain TTF and OTF fonts. Check out custom [resourcepack](https://github.com/JustS-js/World-Days/blob/1.20/static/font.zip) by me to see for yourself how they are constructed.
+
+In the config you need to input the Identifier of chosen Font, which is provided by the Resourcepack you installed.
+In the example, to load chosen font we need to input the "minecraft:" namespace, and then the name of JSON which contains metadata about font:
+"minecraft:test"
+![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_12.png)
+![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_3.png)
+
