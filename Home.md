@@ -24,8 +24,9 @@ It is recommended to use [Cloth Config API](https://github.com/shedaniel/cloth-c
 In the "Style" tab you can find this:
 * Bold, Italic, Obfuscated, Strikethrough, Underline style of text.
 * Text and Shadow colors in HEX code
+* Alpha channel value, which controls the "transparency" of text
 * Font size
-* Custom Font Identifier. To use custom fonts, you need to additionally install resourcepacks which contain TTF and OTF fonts. Check out custom [resourcepack](https://github.com/JustS-js/World-Days/blob/1.20/static/font.zip) by me to see for yourself
+* Custom Font Identifier. To use custom fonts, check out "Custom Fonts" chapter
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_9.png)
 
 ## Settings With Cloth Config API and Without Mod Menu installed
