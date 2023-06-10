@@ -11,7 +11,9 @@ It is recommended to use [Cloth Config API](https://github.com/shedaniel/cloth-c
 ## Settings With Cloth Config API and Mod Menu installed
 
 1. Open Mod Menu screen and find World Days entry. Then Press "Configure..." button to open Config screen provided bu Cloth Config API.
+
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_7.png)
+
 2. On the screen you will see two tabs, "General" and "Style". In "General" tab you can find this settings:
 * Enable/Disable rendering of Day Counter text
 * Count days from 0 or from 1
@@ -20,22 +22,27 @@ It is recommended to use [Cloth Config API](https://github.com/shedaniel/cloth-c
 * Enable/Disable shadow under the text
 * X and Y position of the text
 * X and Y position of the shadow, relatively to the text
+
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_8.png)
+
 In the "Style" tab you can find this:
 * Bold, Italic, Obfuscated, Strikethrough, Underline style of text.
 * Text and Shadow colors in HEX code
 * Alpha channel value, which controls the "transparency" of text
 * Font size
 * Custom Font Identifier. To use custom fonts, check out "Custom Fonts" chapter
+
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_9.png)
 
 ## Settings With Cloth Config API and Without Mod Menu installed
 1. Go to "Options...", than "Video Settings...". You will see "World Days Config" button on top of the screen. Press it, and from there follow instruction above.
+
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_10.png)
 
 ## Settings Without other mods installed
 1. Go to "Options...", than "Video Settings...". On the bottom of the screen you will see "Enable Text Rendering of Day Counter" button. By pressing on it, you can enable/disable the rendering of text from the mod.
 2. To customize more advanced settings, you will need to got to "/.minecraft/config/WorldDays.json" file and redact it by yourself. Then restart the game to apply changes.
+
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_11.png)
 
 # Custom Fonts
