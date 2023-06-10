@@ -44,6 +44,10 @@ To use your Custom Fonts in game, you will need to additionally install resource
 In the config you need to input the Identifier of chosen Font, which is provided by the Resourcepack you installed.
 In the example, to load chosen font we need to input the "minecraft:" namespace, and then the name of JSON which contains metadata about font:
 "minecraft:test"
+
+Bare in mind, you might need to play with Font Size values in the resourcepack and config, because it might be hard to find good resolution.
+For custom fonts i recommend putting big values in the recourcepack Font Size, and then just make the rendering smaller in game via config.
+
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_12.png)
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_3.png)
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_4.png)
