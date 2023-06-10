@@ -1,6 +1,6 @@
 # How to install
 
-You will need to install [Fabric](https://fabricmc.net/) and [Fabric-API](https://modrinth.com/mod/fabric-api) to use this mod.
+You will need to install [Fabric](https://fabricmc.net/) and [Fabric API](https://modrinth.com/mod/fabric-api) to use this mod.
 
 # How to use
 
