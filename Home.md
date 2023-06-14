@@ -10,7 +10,7 @@ It is recommended to use [Cloth Config API](https://github.com/shedaniel/cloth-c
 
 ## Settings With Cloth Config API and Mod Menu installed
 
-1. Open Mod Menu screen and find World Days entry. Then Press "Configure..." button to open Config screen provided byCloth Config API.
+1. Open Mod Menu screen and find World Days entry. Then Press "Configure..." button to open Config screen provided by Cloth Config API.
 
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_7.png)
 
