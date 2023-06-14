@@ -41,7 +41,7 @@ In the "Style" tab you can find this:
 
 ## Settings Without other mods installed
 1. Go to "Options...", than "Video Settings...". On the bottom of the screen you will see "Enable Text Rendering of Day Counter" button. By pressing on it, you can enable/disable the rendering of text from the mod.
-2. To customize more advanced settings, you will need to got to "/.minecraft/config/WorldDays.json" file and redact it by yourself. Then restart the game to apply changes.
+2. To customize more advanced settings, you will need to go to "/.minecraft/config/WorldDays.json" file and edit it by yourself. Then restart the game to apply changes.
 
 ![](https://github.com/JustS-js/World-Days/blob/1.20/static/gallery_11.png)
 
